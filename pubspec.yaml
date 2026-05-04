@@ -1,0 +1,50 @@
+name: business_card_app
+description: Digital Business Card App with NFC and QR sharing
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  provider: ^6.1.1
+
+  # NFC
+  nfc_manager: ^3.3.0
+
+  # QR Code
+  qr_flutter: ^4.1.0
+  mobile_scanner: ^3.5.6
+
+  # Image picker
+  image_picker: ^1.0.7
+  cached_network_image: ^3.3.1
+
+  # Storage
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.2
+
+  # Share
+  share_plus: ^7.2.2
+
+  # Utils
+  uuid: ^4.3.3
+  intl: ^0.19.0
+  url_launcher: ^6.2.5
+  flutter_contacts: ^1.1.7+1
+  permission_handler: ^11.3.0
+
+  # UI
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.0
+  glassmorphism: ^3.0.0
+  dotted_border: ^2.1.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
